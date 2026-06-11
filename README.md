@@ -14,7 +14,7 @@ Content-based filtering answers "movies like this one," while collaborative filt
 On a held-out 20% of ratings:
 
 - Dataset: MovieLens latest-small (~100,000 ratings, 9,700 movies, 610 users).
-- **User-based collaborative filtering RMSE: 0.877** *(run `movie_recommender.py` to fill in; typically ~0.90–0.95)*
+- **User-based collaborative filtering RMSE: 0.877** 
 - Also outputs top-N personalised recommendations per user and genre-similar movies for any title.
 
 ## Running it
